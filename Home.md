@@ -168,3 +168,58 @@ Las restricciones son limitaciones que impactan el desarrollo y diseño del sist
 
 ### Operacionales (Límite de Clase)
 - El límite de participantes en una videollamada de clase debe ser de máximo 5 estudiantes por profesor.
+
+
+# ⚠️ Riesgos (Risks)
+Los riesgos son eventos o condiciones que podrían afectar negativamente el éxito del proyecto.
+
+## 🛡️ Riesgos de Seguridad
+
+| Riesgo | Impacto | Mitigación Propuesta |
+|--------|---------|---------------------|
+| **Vulnerabilidad y Fugas de Datos (RNF-006)**: Exposición de datos personales o credenciales de estudiantes y profesores. | **Alto**. Pérdida de confianza, sanciones legales (si aplica), interrupción del servicio. | Implementar cifrado de datos tanto en tránsito (SSL/TLS) como en reposo (DB). Revisión de seguridad y pruebas de penetración. |
+| **Suplantación de Identidad (RNF-005)**: Agentes maliciosos que se hacen pasar por Estudiantes o Profesores. | **Alto**. Acceso no autorizado a clases, información o funcionalidades de gestión. | Reforzar el sistema de autenticación (login) y el proceso de verificación de registro (código). Implementar validación de roles en cada solicitud al servidor. |
+
+## 📉 Riesgos Técnicos y de Rendimiento
+
+| Riesgo | Impacto | Mitigación Propuesta |
+|--------|---------|---------------------|
+| **Fallo en la Conexión en Tiempo Real (RNF-001, RNF-002)**: El chat y/o las videollamadas no cumplen con los requisitos de baja latencia. | **Crítico**. Falla en el objetivo principal de la aplicación (clases interactivas y comunicación fluida). | Uso de tecnologías especializadas para tiempo real (WebSockets, WebRTC) y pruebas de carga rigurosas antes del lanzamiento. |
+| **Problemas de Escalabilidad (RNF-008)**: El servidor colapsa o se degrada significativamente ante un alto número de usuarios concurrentes. | **Alto**. Interrupción del servicio, mala experiencia de usuario generalizada. | Diseño de una arquitectura en la nube escalable y elástica (auto-escalamiento) y optimización de consultas a la base de datos. |
+
+# 💻 Arquitectura y Diseño
+
+## 🌐 Modelo de Aplicación: Cliente-Servidor
+
+El proyecto SpanishLicense operará bajo un Modelo Cliente-Servidor dado que es una aplicación móvil que requiere manejar grandes volúmenes de datos, sincronización y procesos en tiempo real.
+
+### Cliente
+- **Plataforma**: La aplicación móvil (para iOS y Android) que usarán Estudiantes, Profesores y Administradores.
+- **Función**: Solicitar servicios (registro, login, agendamiento), mostrar la interfaz, reproducir videos, y enviar/recibir mensajes de chat/video.
+
+### Servidor
+- **Infraestructura**: Un servidor central de SpanishLicense (en la nube) donde se alojarán todos los datos y la lógica de negocio.
+- **Función**: Gestionar la autenticación (login/register), almacenar clases pregrabadas, administrar horarios de disponibilidad, procesar el progreso de los estudiantes y facilitar la comunicación en tiempo real (chat y videollamadas).
+
+### Comunicación
+La comunicación se realizará a través de la red (Internet) para:
+- Servicios de autenticación y autorización
+- Sincronización de contenido (ruta de estudio, clases pregrabadas)
+- Procesamiento de datos (registro de calificaciones y progreso)
+- Conexión en tiempo real para chat y videollamadas
+
+## 🚧 Restricciones (Constraints)
+
+Las restricciones son limitaciones que impactan el desarrollo y diseño del sistema.
+
+### Tecnología y Entorno (RNF-007)
+- La aplicación debe ser multiplataforma (iOS y Android), limitando la elección de tecnologías a aquellas que permitan un desarrollo eficiente en ambos sistemas operativos (e.g., React Native o Flutter).
+
+### Calidad de Servicio (RNF-001)
+- El chat en tiempo real debe mantener una latencia de envío de mensajes menor a 2 segundos.
+
+### Funcionalidad (Criterio de Éxito)
+- El sistema de agendamiento debe asegurar que no se puedan programar más de dos clases en la misma hora para un profesor o estudiante.
+
+### Operacionales (Límite de Clase)
+- El límite de participantes en una videollamada de clase debe ser de máximo 5 estudiantes por profesor.
