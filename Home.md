@@ -1,111 +1,64 @@
-Proyecto - Tercer Corte  
-SpanishLicense
- 
-Gestión de Proyectos de Software 
- 
-Juan Pablo Benitez Bernal
- 
-Profesor: Hans Camilo Correa Castro
- 
-Actores: 
-•	Estudiante
-•	Profesor
-•	Administrador
+# Proyecto - Tercer Corte
+# SpanishLicense
 
-Contexto:  SpanishLicense buscan una app móvil que les permita conectar a Profesores nativos, con estudiantes que buscan aprender español de forma remota. 
+**Gestión de Proyectos de Software**
 
-Objetivo: Los estudiantes puedan practicar idiomas, aprender sobre otras culturas y tener una experiencia de conexión global, mediante clases pregrabadas, cuestionarios y exámenes, chat en tiempo real con profesores, opción de agendar (programar) clases y ver las clases mediante la misma aplicación.
+**Estudiante:** Juan Pablo Benitez Bernal  
+**Profesor:** Hans Camilo Correa Castro
 
-Objetivos de éxito :
-1.	Sistema de register con verificación de código 
-2.	Sistema de loging con usuario y contraseña
-3.	Conectar a los estudiantes con profesores nativos
-4.	Mostrar diferentes culturas
-5.	Espacio de clases pregrabadas con una ruta 
-6.	Cuestionarios y exámenes dinámicos
-7.	Chat en tiempo real entre estudiantes y profesores
-8.	Sistema de calendario para ver las clases programadas
-9.	Sistema de agendamiento de clases 
-10.	Video llamadas 
-Criterios de éxito: 
+## 👥 Actores
+- Estudiante
+- Profesor
+- Administrador
 
-•	El sistema diferencia entre profesor y estudiante al hacer el loging
-•	El estudiante puede ver en alta calidad las clases pregrabadas
-•	El estudiante tiene una ruta de estudio
-•	El estudiante puede ver sus tareas asignadas
-•	El estudiante puede ver su progreso mediante una “barra de progreso”
-•	El profesor puede ver el progreso de los estudiantes
-•	El profesor puede ver lo exámenes/cuestionarios de sus estudiantes
-•	El profesor puede asignar tareas
-•	El profesor puede subir y editar su disponibilidad horaria 
-•	El estudiante puede agendar clases de acuerdo a la disponibilidad de los profesores
-•	En el calendario del profesor y del estudiante se muestra el espacio de hora(s) reservada(s) para la clase
-•	No se pueden programar más de dos clases en la misma hora para el profesor o estudiante 
-•	El chat debe ser en tiempo real con una demora menor de 2 segundos de tiempo de envio 
+## 📋 Contexto
+SpanishLicense busca una app móvil que les permita conectar a Profesores nativos, con estudiantes que buscan aprender español de forma remota.
 
-Historias de Usuario :
+## 🎯 Objetivo
+Los estudiantes puedan practicar idiomas, aprender sobre otras culturas y tener una experiencia de conexión global, mediante clases pregrabadas, cuestionarios y exámenes, chat en tiempo real con profesores, opción de agendar (programar) clases y ver las clases mediante la misma aplicación.
 
+## ✅ Objetivos de Éxito
+- Sistema de register con verificación de código
+- Sistema de loging con usuario y contraseña
+- Conectar a los estudiantes con profesores nativos
+- Mostrar diferentes culturas
+- Espacio de clases pregrabadas con una ruta
+- Cuestionarios y exámenes dinámicos
+- Chat en tiempo real entre estudiantes y profesores
+- Sistema de calendario para ver las clases programadas
+- Sistema de agendamiento de clases
+- Video llamadas
 
-Título: Registro de nuevo estudiante en la app móvil
-ID: HU-001 
-Usuario: Estudiante
-Historia:
-El estudiante ingresa a la app móvil por primera vez, donde ingresa nombre, apellido, correo electrónico, contraseña, verifica contraseña, y código del producto.
+## 📊 Criterios de Éxito
+- El sistema diferencia entre profesor y estudiante al hacer el loging
+- El estudiante puede ver en alta calidad las clases pregrabadas
+- El estudiante tiene una ruta de estudio
+- El estudiante puede ver sus tareas asignadas
+- El estudiante puede ver su progreso mediante una "barra de progreso"
+- El profesor puede ver el progreso de los estudiantes
+- El profesor puede ver los exámenes/cuestionarios de sus estudiantes
+- El profesor puede asignar tareas
+- El profesor puede subir y editar su disponibilidad horaria
+- El estudiante puede agendar clases de acuerdo a la disponibilidad de los profesores
+- En el calendario del profesor y del estudiante se muestra el espacio de hora(s) reservada(s) para la clase
+- No se pueden programar más de dos clases en la misma hora para el profesor o estudiante
+- El chat debe ser en tiempo real con una demora menor de 2 segundos de tiempo de envío
 
+## 📖 Historias de Usuario
 
-Título: Ingreso de usuario en la app móvil
-ID: HU-002
-Usuarios: Estudiante, profesor o administrador
-Historia: 
-El usuario ingresa con sus credenciales, (Usuario y contraseña) e ingresa al sistema
-
-Título: Ruta de aprendizaje
-ID: HU-003
-Usuarios: Estudiante
-Historia: El estudiante ve su ruta de aprendizaje, junto a su progreso actual, donde puede seleccionar a que clase pregrabada asistir.
-
-Título: Clases/quiz/cuestionario
-ID: HU-004
-Usuarios: Estudiante
-Historia: El estudiante ve la clase pregrabada en alta calidad/ cuestionario u examen donde al acabar le aparece el resultado y errores
-
-Título: calendario y Agendamiento de clases
-ID: HU-005
-Usuarios: Estudiante
-Historia: El estudiante ingresa a calendario donde puede agendar clases de acuerdo con la disponibilidad de los profesores, y ver las clases programadas en el calendario
-
-
-
-
-Título: Calendario de clases
-ID: HU-006
-Usuarios: Profesor
-Historia: El profesor puede ver sus clases programadas y ajustar su disponibilidad horaria
-
-Título: Chat en tiempo real
-ID: Hu-007
-Usuarios: Profesor, Estudiante, Administrador
-Historia: Los usuarios puede enviar y recibir mensajes en tiempo real
-
-Título: Video llamada
-ID: Hu-008
-Usuarios: Profesor, Estudiante
-Historia: Los usuarios entran a la videollamada a la hora programada de la clase. (límite de 5 estudiantes por clase)
-
-Título: Gestión de empresa
-ID: Hu-009
-Usuarios: Administrador
-Historia: El administrador puede ver las clases programadas, entre profesores y alumnos 
-
-Título: Progreso alumno
-ID: Hu-010
-Usuarios: Administrador, Profesor
-Historia: El usuario puede ver el progreso y resultado del estudiante, además de poder ver, agregar y modificar las tareas
-
-Título: Gestión de usuarios
-ID: Hu-010
-Usuarios: Administrador
-Historia: El usuario puede agregar, editar o eliminar usuarios.
+| ID | Título | Usuario | Historia |
+|----|--------|---------|----------|
+| HU-001 | Registro de nuevo estudiante en la app móvil | Estudiante | El estudiante ingresa a la app móvil por primera vez, donde ingresa nombre, apellido, correo electrónico, contraseña, verifica contraseña, y código del producto. |
+| HU-002 | Ingreso de usuario en la app móvil | Estudiante, Profesor, Administrador | El usuario ingresa con sus credenciales (Usuario y contraseña) e ingresa al sistema. |
+| HU-003 | Ruta de aprendizaje | Estudiante | El estudiante ve su ruta de aprendizaje, junto a su progreso actual, donde puede seleccionar a que clase pregrabada asistir. |
+| HU-004 | Clases/quiz/cuestionario | Estudiante | El estudiante ve la clase pregrabada en alta calidad/ cuestionario u examen donde al acabar le aparece el resultado y errores. |
+| HU-005 | Calendario y Agendamiento de clases | Estudiante | El estudiante ingresa a calendario donde puede agendar clases de acuerdo con la disponibilidad de los profesores, y ver las clases programadas en el calendario. |
+| HU-006 | Calendario de clases | Profesor | El profesor puede ver sus clases programadas y ajustar su disponibilidad horaria. |
+| HU-007 | Chat en tiempo real | Profesor, Estudiante, Administrador | Los usuarios puede enviar y recibir mensajes en tiempo real. |
+| HU-008 | Video llamada | Profesor, Estudiante | Los usuarios entran a la videollamada a la hora programada de la clase (límite de 5 estudiantes por clase). |
+| HU-009 | Gestión de empresa | Administrador | El administrador puede ver las clases programadas, entre profesores y alumnos. |
+| HU-010 | Progreso alumno | Administrador, Profesor | El usuario puede ver el progreso y resultado del estudiante, además de poder ver, agregar y modificar las tareas. |
+| HU-011 | Gestión de usuarios | Administrador | El usuario puede agregar, editar o eliminar usuarios. |
 
 | ID      | Nombre                           | Tipo       | Prioridad | Actores                           | Entrada                                              | Salida                                                          | Relación                     | Descripción                                                                                                                              |
 |---------|----------------------------------|------------|-----------|-----------------------------------|------------------------------------------------------|-----------------------------------------------------------------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
