@@ -129,3 +129,42 @@ Historia: El usuario puede agregar, editar o eliminar usuarios.
 | RNF-007 | Compatibilidad Móvil             | Alta      | La aplicación debe ser compatible con las últimas 3 versiones principales de los sistemas operativos iOS y Android.                        | Contexto: "app móvil"                                                           |
 | RNF-008 | Escalabilidad de Usuarios        | Media     | El sistema debe poder soportar hasta 1000 usuarios activos simultáneamente sin degradación significativa del rendimiento (latencia RNF-001 y RNF-003). | Crecimiento del negocio                                                         |
 | RNF-009 | Calidad de Streaming             | Alta      | El reproductor de las clases pregrabadas debe soportar reproducción en Alta Calidad (HD) y adaptarse dinámicamente a la velocidad de conexión del estudiante. | Criterio: "El estudiante puede ver en alta calidad las clases pregrabadas"     |
+
+
+
+# Arquitectura y Diseño
+
+## Modelo de Aplicación: Cliente-Servidor
+
+El proyecto SpanishLicense operará bajo un Modelo Cliente-Servidor dado que es una aplicación móvil que requiere manejar grandes volúmenes de datos, sincronización y procesos en tiempo real.
+
+### Cliente
+- **Plataforma**: La aplicación móvil (para iOS y Android) que usarán Estudiantes, Profesores y Administradores.
+- **Función**: Solicitar servicios (registro, login, agendamiento), mostrar la interfaz, reproducir videos, y enviar/recibir mensajes de chat/video.
+
+### Servidor
+- **Infraestructura**: Un servidor central de SpanishLicense (en la nube) donde se alojarán todos los datos y la lógica de negocio.
+- **Función**: Gestionar la autenticación (login/register), almacenar clases pregrabadas, administrar horarios de disponibilidad, procesar el progreso de los estudiantes y facilitar la comunicación en tiempo real (chat y videollamadas).
+
+### Comunicación
+La comunicación se realizará a través de la red (Internet) para:
+- Servicios de autenticación y autorización
+- Sincronización de contenido (ruta de estudio, clases pregrabadas)
+- Procesamiento de datos (registro de calificaciones y progreso)
+- Conexión en tiempo real para chat y videollamadas
+
+##  Restricciones (Constraints)
+
+Las restricciones son limitaciones que impactan el desarrollo y diseño del sistema.
+
+### Tecnología y Entorno (RNF-007)
+- La aplicación debe ser multiplataforma (iOS y Android), limitando la elección de tecnologías a aquellas que permitan un desarrollo eficiente en ambos sistemas operativos (e.g., React Native o Flutter).
+
+### Calidad de Servicio (RNF-001)
+- El chat en tiempo real debe mantener una latencia de envío de mensajes menor a 2 segundos.
+
+### Funcionalidad (Criterio de Éxito)
+- El sistema de agendamiento debe asegurar que no se puedan programar más de dos clases en la misma hora para un profesor o estudiante.
+
+### Operacionales (Límite de Clase)
+- El límite de participantes en una videollamada de clase debe ser de máximo 5 estudiantes por profesor.
