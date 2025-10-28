@@ -1,7 +1,7 @@
 # Proyecto - Tercer Corte
 # SpanishLicense
 
-**Desarrollo Movile**
+**Desarrollo Movil**
 
 **Estudiante:** Juan Pablo Benitez Bernal  
 **Profesor:** Hans Camilo Correa Castro
