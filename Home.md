@@ -1,7 +1,7 @@
 # Proyecto - Tercer Corte
 # SpanishLicense
 
-**Gestión de Proyectos de Software**
+**Desarrollo Movile**
 
 **Estudiante:** Juan Pablo Benitez Bernal  
 **Profesor:** Hans Camilo Correa Castro
