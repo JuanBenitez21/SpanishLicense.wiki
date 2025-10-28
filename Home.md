@@ -107,70 +107,13 @@ ID: Hu-010
 Usuarios: Administrador
 Historia: El usuario puede agregar, editar o eliminar usuarios.
 
-Requerimientos: 
-Funcionales: 
-ID 	RF-001 
-Nombre 	Registro de clases en la app móvil
-Tipo 	Funcional  
-Prioridad 	Alta 
-Actores 	Administrador
-Entrada 	Videos, cuestionarios y examenes
-Salida 	Registro en la DB, confirmación de subida
-Relación 	HU-003, HU-004
-Descripción 	El sistema debe permitir al administrador el subir clases, cuestionarios y examnes, además de permitirle organizarlo en la ruta de estudio 
-
-
-ID: Rf-002
-Nombre: Disponibilidad de clases
-Tipo: Funcional
-Prioridad: Alta
-Actores: Profesor
-Entrada: Dia y horas de disponibilidad
-Salida: Registro en la DB y mensaje de confirmación
-Relación: HU-005, HU-006, HU-009
-Descripción: El sistema debe permitir al usuario ingresar su disponibilidad horaria para dar las clases
-
-ID: Rf-003
-Nombre: Agendamiento de clases
-Tipo: Funcional
-Prioridad: Alta
-Actores: Estudiantes
-Entrada: Selección de horario de acuerdo a disponibilidad
-Salida: Registro en la DB y mensaje de confirmación 
-Relación: HU-005, HU-006, HU-009
-Descripción: El sistema debe permitir al usuario agendar una clase de acuerdo a la disponibilidad horaria de los profesores
-
-ID: Rf-004
-Nombre: Clases en vivo
-Tipo: Funcional
-Prioridad: Media
-Actores: Estudiante, Profesor
-Entrada: …
-Salida: …
-Relación: HU-005, HU-006, HU-008
-Descripción: Los usuarios deben poder ingresar a la video llamada para tener la clase.
-
-ID: Rf-005
-Nombre: Chat en tiempo real
-Prioridad: Media
-Actores: Estudiante, Profesor, Administrador
-Entrada: Mensaje
-Salida: Visualización del mensaje y envió
-Relación: HU-007
-Descripción: Los usuarios pueden intercambiar mensajes en tiempo real
-
-
-
-<html><head></head><body>
-ID | Nombre | Tipo | Prioridad | Actores | Entrada | Salida | Relación | Descripción
--- | -- | -- | -- | -- | -- | -- | -- | --
-RF-001 | Registro de clases en la app móvil | Funcional | Alta | Administrador | Videos, cuestionarios y exámenes | Registro en la DB, confirmación de subida | HU-003, HU-004 | El sistema debe permitir al administrador subir clases, cuestionarios y exámenes, además de permitirle organizarlos en la ruta de estudio.
-RF-002 | Disponibilidad de clases | Funcional | Alta | Profesor | Día y horas de disponibilidad | Registro en la DB y mensaje de confirmación | HU-005, HU-006, HU-009 | El sistema debe permitir al profesor ingresar y editar su disponibilidad horaria para dar las clases.
-RF-003 | Agendamiento de clases | Funcional | Alta | Estudiantes | Selección de horario de acuerdo a disponibilidad del profesor | Registro en la DB, notificación al profesor, y mensaje de confirmación | HU-005, HU-006, HU-009 | El sistema debe permitir al estudiante agendar una clase de acuerdo a la disponibilidad horaria de los profesores, respetando la restricción de no superposición.
-RF-004 | Clases en vivo | Funcional | Media | Estudiante, Profesor | Ingreso a la sala de videollamada | Conexión de audio/video y control de participantes (máx. 5 estudiantes) | HU-005, HU-006, HU-008 | Los usuarios deben poder ingresar a la sala de videollamada a la hora programada para tener la clase.
-RF-005 | Chat en tiempo real | Funcional | Media | Estudiante, Profesor, Administrador | Mensaje de texto | Visualización instantánea del mensaje, y notificación de mensaje nuevo | HU-007 | Los usuarios pueden intercambiar mensajes en tiempo real con una demora de envío menor a 2 segundos.
-RF-006 | Gestión de usuarios | Funcional | Alta | Administrador | Nombre, Rol, Email, Contraseña (y otros datos de perfil) | Registro/Actualización/Eliminación en la DB, mensaje de confirmación | HU-011 (Corregida) | El administrador puede agregar, editar o eliminar cuentas de usuario (Estudiante, Profesor, Administrador) y asignar roles.
-RF-007 | Visualización de Progreso | Funcional | Alta | Estudiante, Profesor, Administrador | N/A | Barra de progreso, resultados de exámenes/cuestionarios, lista de tareas | HU-003, HU-010 | El sistema debe mostrar el progreso del estudiante (barra, puntajes, tareas asignadas/completadas) al estudiante, profesor y administrador (con distinto nivel de detalle).
-
-</body></html>
+| ID      | Nombre                           | Tipo       | Prioridad | Actores                           | Entrada                                              | Salida                                                          | Relación                     | Descripción                                                                                                                              |
+|---------|----------------------------------|------------|-----------|-----------------------------------|------------------------------------------------------|-----------------------------------------------------------------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| RF-001  | Registro de clases en la app móvil | Funcional  | Alta      | Administrador                     | Videos, cuestionarios y exámenes                     | Registro en la DB, confirmación de subida                       | HU-003, HU-004              | El sistema debe permitir al administrador subir clases, cuestionarios y exámenes, además de permitirle organizarlos en la ruta de estudio. |
+| RF-002  | Disponibilidad de clases         | Funcional  | Alta      | Profesor                          | Día y horas de disponibilidad                        | Registro en la DB y mensaje de confirmación                     | HU-005, HU-006, HU-009      | El sistema debe permitir al profesor ingresar y editar su disponibilidad horaria para dar las clases.                                   |
+| RF-003  | Agendamiento de clases           | Funcional  | Alta      | Estudiantes                       | Selección de horario de acuerdo a disponibilidad del profesor | Registro en la DB, notificación al profesor, y mensaje de confirmación | HU-005, HU-006, HU-009      | El sistema debe permitir al estudiante agendar una clase de acuerdo a la disponibilidad horaria de los profesores, respetando la restricción de no superposición. |
+| RF-004  | Clases en vivo                   | Funcional  | Media     | Estudiante, Profesor              | Ingreso a la sala de videollamada                    | Conexión de audio/video y control de participantes (máx. 5 estudiantes) | HU-005, HU-006, HU-008      | Los usuarios deben poder ingresar a la sala de videollamada a la hora programada para tener la clase.                                   |
+| RF-005  | Chat en tiempo real              | Funcional  | Media     | Estudiante, Profesor, Administrador | Mensaje de texto                                     | Visualización instantánea del mensaje, y notificación de mensaje nuevo | HU-007                      | Los usuarios pueden intercambiar mensajes en tiempo real con una demora de envío menor a 2 segundos.                                   |
+| RF-006  | Gestión de usuarios              | Funcional  | Alta      | Administrador                     | Nombre, Rol, Email, Contraseña (y otros datos de perfil) | Registro/Actualización/Eliminación en la DB, mensaje de confirmación | HU-011 (Corregida)          | El administrador puede agregar, editar o eliminar cuentas de usuario (Estudiante, Profesor, Administrador) y asignar roles.             |
+| RF-007  | Visualización de Progreso        | Funcional  | Alta      | Estudiante, Profesor, Administrador | N/A                                                  | Barra de progreso, resultados de exámenes/cuestionarios, lista de tareas | HU-003, HU-010              | El sistema debe mostrar el progreso del estudiante (barra, puntajes, tareas asignadas/completadas) al estudiante, profesor y administrador (con distinto nivel de detalle). |
 
