@@ -37,7 +37,6 @@ Los estudiantes puedan practicar idiomas, aprender sobre otras culturas y tener 
 - El estudiante puede ver su progreso mediante una "barra de progreso"
 - El profesor puede ver el progreso de los estudiantes
 - El profesor puede ver los exámenes/cuestionarios de sus estudiantes
-- El profesor puede asignar tareas
 - El profesor puede subir y editar su disponibilidad horaria
 - El estudiante puede agendar clases de acuerdo a la disponibilidad de los profesores
 - En el calendario del profesor y del estudiante se muestra el espacio de hora(s) reservada(s) para la clase
