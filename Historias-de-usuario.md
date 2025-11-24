@@ -11,6 +11,4 @@
 | HU-006 | Calendario de clases | Profesor | El profesor puede ver sus clases programadas y ajustar su disponibilidad horaria. |
 | HU-007 | Chat en tiempo real | Profesor, Estudiante, Administrador | Los usuarios puede enviar y recibir mensajes en tiempo real. |
 | HU-008 | Video llamada | Profesor, Estudiante | Los usuarios entran a la videollamada a la hora programada de la clase (límite de 5 estudiantes por clase). |
-| HU-009 | Gestión de empresa | Administrador | El administrador puede ver las clases programadas, entre profesores y alumnos. |
-| HU-010 | Progreso alumno | Administrador, Profesor | El usuario puede ver el progreso y resultado del estudiante, además de poder ver, agregar y modificar las tareas. |
-| HU-011 | Gestión de usuarios | Administrador | El usuario puede agregar, editar o eliminar usuarios. |
+| HU-009 | Progreso alumno | Administrador, Profesor | El usuario puede ver el progreso y resultado del estudiante. |
