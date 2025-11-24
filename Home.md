@@ -21,7 +21,6 @@ Los estudiantes puedan practicar idiomas, aprender sobre otras culturas y tener 
 - Sistema de register con verificación de código
 - Sistema de loging con usuario y contraseña
 - Conectar a los estudiantes con profesores nativos
-- Mostrar diferentes culturas
 - Espacio de clases pregrabadas con una ruta
 - Cuestionarios y exámenes dinámicos
 - Chat en tiempo real entre estudiantes y profesores
@@ -33,7 +32,6 @@ Los estudiantes puedan practicar idiomas, aprender sobre otras culturas y tener 
 - El sistema diferencia entre profesor y estudiante al hacer el loging
 - El estudiante puede ver en alta calidad las clases pregrabadas
 - El estudiante tiene una ruta de estudio
-- El estudiante puede ver sus tareas asignadas
 - El estudiante puede ver su progreso mediante una "barra de progreso"
 - El profesor puede ver el progreso de los estudiantes
 - El profesor puede ver los exámenes/cuestionarios de sus estudiantes
